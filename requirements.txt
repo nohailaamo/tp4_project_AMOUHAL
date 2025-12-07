@@ -1,0 +1,8 @@
+mediapipe
+numpy
+pandas
+opencv-python
+opencv-contrib-python
+librosa
+soundfile
+matplotlib
